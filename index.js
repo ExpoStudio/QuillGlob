@@ -27,7 +27,7 @@ client.once('ready', () => {
   client.user.setActivity("Software Made by ESI© productions. Squillglob version 5.5.");
   //Software Made by ESI© productions. Credit for creation to SquiddyBoi Studios©. Squillglob version 5.2
 });
-const owner = "<@725868682659495977>"
+const owner = "<Redacted>"
 client.on('message', message => {
   if (!message.content.startsWith(prefix) || message.author.bot) return;
 
@@ -1051,7 +1051,7 @@ client.on('message', message => {
 
 
 
-client.login('ODM4MTI1OTcwOTkyNTI5NDc4.YI2jow.8Bw4vhtUYiBTLZ0gZcs6EgUU4IE');
+client.login();
 function newFunction() {
     --unhandled - rejections;
     strict;
