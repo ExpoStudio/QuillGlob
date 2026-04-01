@@ -1,0 +1,23 @@
+module.exports = {
+  name = 'role check'
+  description = 'checks your role to use commands'
+  execute(message, '-door') {
+
+
+    if(message.member.roles.cache.has('838203684482580495')){
+        message.channel.send('YOOOEEEEE')
+
+
+    } else {
+      message.channel.send('this not right')
+    }
+
+
+  }
+
+}
+
+
+
+
+

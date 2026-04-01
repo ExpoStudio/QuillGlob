@@ -1,0 +1,5 @@
+Yo
+      if (message.content.startsWith(`-`)) {
+        let messageArgs = args.join(" ")
+        //I used quotes here instead of / +/
+        message.react(`${messageArgs}`)

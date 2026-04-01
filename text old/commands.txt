@@ -1,0 +1,19 @@
+});
+client.on('message', message => {
+	if (message.member.roles.cache.has('838203684482580495')){
+    (message.channel.send('test of succession')
+   else message.channel.send('this is a test to see')
+	message.channel.send('No, you can not use this you bookie can');
+  } else if (message.content === '-')
+    message.channel.send(':middle_finger:')
+  } else if (message.content === '-quintoupledoor') {
+    message.channel.send('Do not ever mention the words "quin" around me you simpleton')
+  } else if (message.content === 'back off my homie: Vinblob, you stoopid quillgarbot') {
+    message.channel.send('<@766823777878540298> backoff cashier')
+  } else if (message.content === '-sextoupledoor') {
+    message.channel.send(':door: :door: :door: :door: :door: :door: <:squidwardeggplant:759305378328084500> ')
+  } else if (message.content === 'bro quillgarbage youre more useless than a white crayon like get a life and stop replying to me you redditor, youre lifeless like a twitter user and weirder than a discord mod <:__:838142814809227286>') {
+    message.channel.send('"')
+  } else if (message.content === '@everyone') {
+    message.channel.send('Oh shut up you Blob Can')
+  }

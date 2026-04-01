@@ -1,0 +1,12 @@
+});
+
+client.on('message', message => {
+  } else if (message.content === '/e dip') {
+    message.channel.send('<a:load2:800133096175173672>')
+  } else if (message.content === '/e justified') {
+    message.channel.send('<a:load2:838191308618989569>')  
+  } else if (message.content === '/e gold inGOTTEM') {
+    message.channel.send('https://u.cubeupload.com/UlsPPi/thebestthing.gif') 
+  } else if (message.content === '/e poglin') {
+    message.channel.send('https://i.redd.it/5g6gy3i0gt561.png')
+  }

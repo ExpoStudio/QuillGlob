@@ -1,0 +1,57 @@
+const ytdl = require("ytdl-core");
+
+var servers = {};
+
+              client.on('message', message => {
+              let args = message.content.substring(prefix.length).split(" ")
+
+              switch (args[0]) {
+                case 'v>play':
+
+                  function play(connection, message){
+                    var server = servers[message.guild.id]
+
+                    server.dispatcher = connection.playStream(ytdl(server.queue[0], {filter: "audioonly"}))
+                    server.queue.shift
+
+                    server.dispatcher.on("end", function(){
+                      if(server.queue[0]){
+                        play(connection, message)
+                      } else {
+                        connection.disconnect();
+                      }
+                    });
+
+
+                  }
+
+                  if (message.member.roles.cache.some(r => r.name == "foul")){
+                    message.channel.send("You have committed a foul act, therefore, you cannot speak")
+                  } else if (notResponding.has(message.author.id)){
+                    return;
+                  } else {
+                  try { if(!args[1]){
+                    message.channel.send("Dude, you need to give me a link to work with here");
+                    return;
+                  }
+
+                  if(!message.member.voiceChannel){
+                    message.channel.send("Well yes, but you arent in a voice channel... so no.")
+                    return;
+                  }
+
+                  if(!servers[message.guild.id]) servers[message.guild.id] = {
+                    queue: []
+                  }
+
+                  var server = servers[message.guild.id];
+
+                  server.queue.push(args[1]);
+
+                  if(!message.guild.voiceConnection) message.member.voiceChannel.join().then(function(connection){
+                    play(connection, message);
+                  })
+                } catch(error){ message.react("<:what:954475719994523709>") };//17:39
+               }
+              }
+            });
